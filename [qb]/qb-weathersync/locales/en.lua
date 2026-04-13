@@ -1,0 +1,60 @@
+local Translations = {
+    weather = {
+        now_frozen = 'Thời tiết đã được đóng băng.',
+        now_unfrozen = 'Thời tiết đã được bỏ đóng băng.',
+        invalid_syntax = 'Sai cú pháp, cú pháp đúng là: /weather <loại thời tiết> ',
+        invalid_syntaxc = 'Sai cú pháp, hãy sử dụng /weather <loại thời tiết>!',
+        updated = 'Thời tiết đã được cập nhật.',
+        invalid = 'Loại thời tiết không hợp lệ, các loại hợp lệ là: \nEXTRASUNNY CLEAR NEUTRAL SMOG FOGGY OVERCAST CLOUDS CLEARING RAIN THUNDER SNOW BLIZZARD SNOWLIGHT XMAS HALLOWEEN ',
+        invalidc = 'Loại thời tiết không hợp lệ, các loại hợp lệ là: \nEXTRASUNNY CLEAR NEUTRAL SMOG FOGGY OVERCAST CLOUDS CLEARING RAIN THUNDER SNOW BLIZZARD SNOWLIGHT XMAS HALLOWEEN ',
+        willchangeto = 'Thời tiết sẽ chuyển sang: %{value}.',
+        accessdenied = 'Bạn không có quyền sử dụng lệnh /weather.',
+    },
+    dynamic_weather = {
+        disabled = 'Thay đổi thời tiết tự động đã bị tắt.',
+        enabled = 'Thay đổi thời tiết tự động đã được bật.',
+    },
+    time = {
+        frozenc = 'Thời gian đã được đóng băng.',
+        unfrozenc = 'Thời gian đã được bỏ đóng băng.',
+        now_frozen = 'Thời gian đã được đóng băng.',
+        now_unfrozen = 'Thời gian đã được bỏ đóng băng.',
+        morning = 'Thời gian đã được đặt thành Buổi sáng.',
+        noon = 'Thời gian đã được đặt thành Buổi trưa.',
+        evening = 'Thời gian đã được đặt thành Buổi chiều tối.',
+        night = 'Thời gian đã được đặt thành Ban đêm.',
+        change = 'Thời gian đã thay đổi thành %{value}:%{value2}.',
+        changec = 'Thời gian đã được thay đổi thành: %{value}!',
+        invalid = 'Sai cú pháp, cú pháp đúng là: time <giờ> <phút> !',
+        invalidc = 'Sai cú pháp. Hãy sử dụng /time <giờ> <phút>!',
+        access = 'Bạn không có quyền sử dụng lệnh /time.',
+    },
+    blackout = {
+        enabled = 'Chế độ mất điện (Blackout) đã được bật.',
+        enabledc = 'Chế độ mất điện (Blackout) đã được bật.',
+        disabled = 'Chế độ mất điện (Blackout) đã bị tắt.',
+        disabledc = 'Chế độ mất điện (Blackout) đã bị tắt.',
+    },
+    help = {
+        weathercommand = 'Thay đổi thời tiết.',
+        weathertype = 'loại thời tiết',
+        availableweather = 'Các loại có sẵn: extrasunny, clear, neutral, smog, foggy, overcast, clouds, clearing, rain, thunder, snow, blizzard, snowlight, xmas & halloween',
+        timecommand = 'Thay đổi thời gian.',
+        timehname = 'giờ',
+        timemname = 'phút',
+        timeh = 'Một số từ 0 - 23',
+        timem = 'Một số từ 0 - 59',
+        freezecommand = 'Đóng băng / Bỏ đóng băng thời gian.',
+        freezeweathercommand = 'Bật/Tắt thay đổi thời tiết tự động.',
+        morningcommand = 'Đặt thời gian thành 09:00',
+        nooncommand = 'Đặt thời gian thành 12:00',
+        eveningcommand = 'Đặt thời gian thành 18:00',
+        nightcommand = 'Đặt thời gian thành 23:00',
+        blackoutcommand = 'Bật/Tắt chế độ mất điện toàn thành phố.',
+    },
+}
+
+Lang = Lang or Locale:new({
+    phrases = Translations,
+    warnOnMissing = true
+})
